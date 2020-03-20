@@ -10,4 +10,5 @@ curl https://corona-stats.online/Canada?format=json
 
 ### Références
 * https://github.com/sagarkarira/coronavirus-tracker-cli/
+* https://spring.io/projects/spring-cloud-kubernetes
 
