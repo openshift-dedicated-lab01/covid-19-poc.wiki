@@ -1,5 +1,3 @@
-# Liens utiles
-
 ### Kubernetes
 * https://github.com/kubernetes-up-and-running/examples
 
