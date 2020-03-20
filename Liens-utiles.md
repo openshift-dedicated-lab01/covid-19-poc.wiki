@@ -3,7 +3,10 @@
 
 ### Openshift
 * https://learn.openshift.com/introduction
+
+### Github
 * https://developers.redhat.com/blog/2020/02/13/openshift-actions-deploy-to-red-hat-openshift-directly-from-your-github-repository/
+* https://github.com/marketplace/actions/openshift-action
 
 ### SpringBoot
 * https://spring.io/guides/gs/spring-boot-docker/
